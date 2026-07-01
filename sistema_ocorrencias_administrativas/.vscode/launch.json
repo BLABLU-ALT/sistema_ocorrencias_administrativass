@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Flutter Chrome",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "deviceId": "chrome",
+      "env": {
+        "PUB_CACHE": "C:\\Users\\duarte.jeziel\\Documents\\Codex\\pub-cache",
+        "APPDATA": "C:\\Users\\duarte.jeziel\\Documents\\Codex\\appdata",
+        "LOCALAPPDATA": "C:\\Users\\duarte.jeziel\\Documents\\Codex\\localappdata",
+        "GIT_CONFIG_GLOBAL": "C:\\Users\\duarte.jeziel\\Documents\\Codex\\gitconfig",
+        "CHROME_EXECUTABLE": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+      }
+    }
+  ]
+}

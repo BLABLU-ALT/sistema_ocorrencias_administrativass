@@ -1,0 +1,89 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Flutter: pub get",
+      "type": "shell",
+      "command": "flutter",
+      "args": ["pub", "get"],
+      "options": {
+        "cwd": "${workspaceFolder}\\sistema_ocorrencias_administrativas-main",
+        "env": {
+          "Path": "C:\\Users\\duarte.jeziel\\Documents\\Codex\\flutter-bin;C:\\Users\\duarte.jeziel\\Documents\\Codex\\flutter-sdk\\bin;${env:Path}",
+          "PUB_CACHE": "C:\\Users\\duarte.jeziel\\Documents\\Codex\\pub-cache",
+          "APPDATA": "C:\\Users\\duarte.jeziel\\Documents\\Codex\\appdata",
+          "LOCALAPPDATA": "C:\\Users\\duarte.jeziel\\Documents\\Codex\\localappdata",
+          "GIT_CONFIG_GLOBAL": "C:\\Users\\duarte.jeziel\\Documents\\Codex\\gitconfig",
+          "FLUTTER_PREBUILT_ENGINE_VERSION": "a10d8ac38de835021c8d2f920dbf50a920ccc030",
+          "FLUTTER_ALREADY_LOCKED": "true",
+          "CHROME_EXECUTABLE": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+        }
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Flutter: analyze",
+      "type": "shell",
+      "command": "flutter",
+      "args": ["analyze"],
+      "options": {
+        "cwd": "${workspaceFolder}\\sistema_ocorrencias_administrativas-main",
+        "env": {
+          "Path": "C:\\Users\\duarte.jeziel\\Documents\\Codex\\flutter-bin;C:\\Users\\duarte.jeziel\\Documents\\Codex\\flutter-sdk\\bin;${env:Path}",
+          "PUB_CACHE": "C:\\Users\\duarte.jeziel\\Documents\\Codex\\pub-cache",
+          "APPDATA": "C:\\Users\\duarte.jeziel\\Documents\\Codex\\appdata",
+          "LOCALAPPDATA": "C:\\Users\\duarte.jeziel\\Documents\\Codex\\localappdata",
+          "GIT_CONFIG_GLOBAL": "C:\\Users\\duarte.jeziel\\Documents\\Codex\\gitconfig",
+          "FLUTTER_PREBUILT_ENGINE_VERSION": "a10d8ac38de835021c8d2f920dbf50a920ccc030",
+          "FLUTTER_ALREADY_LOCKED": "true",
+          "CHROME_EXECUTABLE": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+        }
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Flutter: test",
+      "type": "shell",
+      "command": "flutter",
+      "args": ["test"],
+      "options": {
+        "cwd": "${workspaceFolder}\\sistema_ocorrencias_administrativas-main",
+        "env": {
+          "Path": "C:\\Users\\duarte.jeziel\\Documents\\Codex\\flutter-bin;C:\\Users\\duarte.jeziel\\Documents\\Codex\\flutter-sdk\\bin;${env:Path}",
+          "PUB_CACHE": "C:\\Users\\duarte.jeziel\\Documents\\Codex\\pub-cache",
+          "APPDATA": "C:\\Users\\duarte.jeziel\\Documents\\Codex\\appdata",
+          "LOCALAPPDATA": "C:\\Users\\duarte.jeziel\\Documents\\Codex\\localappdata",
+          "GIT_CONFIG_GLOBAL": "C:\\Users\\duarte.jeziel\\Documents\\Codex\\gitconfig",
+          "FLUTTER_PREBUILT_ENGINE_VERSION": "a10d8ac38de835021c8d2f920dbf50a920ccc030",
+          "FLUTTER_ALREADY_LOCKED": "true",
+          "CHROME_EXECUTABLE": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+        }
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Flutter: run Chrome",
+      "type": "shell",
+      "command": "flutter",
+      "args": ["run", "-d", "chrome"],
+      "options": {
+        "cwd": "${workspaceFolder}\\sistema_ocorrencias_administrativas-main",
+        "env": {
+          "Path": "C:\\Users\\duarte.jeziel\\Documents\\Codex\\flutter-bin;C:\\Users\\duarte.jeziel\\Documents\\Codex\\flutter-sdk\\bin;${env:Path}",
+          "PUB_CACHE": "C:\\Users\\duarte.jeziel\\Documents\\Codex\\pub-cache",
+          "APPDATA": "C:\\Users\\duarte.jeziel\\Documents\\Codex\\appdata",
+          "LOCALAPPDATA": "C:\\Users\\duarte.jeziel\\Documents\\Codex\\localappdata",
+          "GIT_CONFIG_GLOBAL": "C:\\Users\\duarte.jeziel\\Documents\\Codex\\gitconfig",
+          "FLUTTER_PREBUILT_ENGINE_VERSION": "a10d8ac38de835021c8d2f920dbf50a920ccc030",
+          "FLUTTER_ALREADY_LOCKED": "true",
+          "CHROME_EXECUTABLE": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+        }
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    }
+  ]
+}
